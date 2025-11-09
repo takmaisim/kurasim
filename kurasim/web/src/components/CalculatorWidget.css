@@ -1,0 +1,86 @@
+.calculator-widget {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.calculator-widget.compact {
+  padding: 20px;
+}
+
+.calculator-widget h3 {
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.widget-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.widget-form .form-group {
+  margin-bottom: 0;
+}
+
+.widget-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.widget-form input,
+.widget-form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.widget-form input:focus,
+.widget-form select:focus {
+  outline: none;
+  border-color: #007AFF;
+}
+
+.widget-result {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.result-item:last-child {
+  margin-bottom: 0;
+}
+
+.result-item span {
+  color: #666;
+}
+
+.result-item strong {
+  color: #333;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .calculator-widget {
+    padding: 20px;
+  }
+  
+  .calculator-widget.compact {
+    padding: 16px;
+  }
+}
